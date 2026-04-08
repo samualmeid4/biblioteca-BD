@@ -1,0 +1,13 @@
+ativar o venv
+.\venv\Scripts\activate
+----------------------------------------------------
+pip install prettytable
+----------------------------------------------------
+python manage.py nome do arquivo
+------------------------
+\Programação em BD\Biblioteca\biblioteca>
+----------------------------------------------------
+super user
+samuel
+123
+----------------------------------------------------
